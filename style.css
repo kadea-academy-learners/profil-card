@@ -1,0 +1,97 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: #9298E3;
+}
+.container{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 6rem;    
+}
+.containerMain{
+    display: flex;
+    /* width: 50%; */
+    width: 20rem;
+    height: 27rem;
+    flex-direction: column;
+    /* border: 1px solid rgba(0, 0, 0, 0.2); */
+    background-color: #E8E8E8;
+    border-radius: 30px;
+    box-shadow: 8px 8px 15px rgb(0, 0, 0, 0.2);
+    padding: 2rem;
+    gap: 2rem;
+}
+.firstContainer{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+}
+.seconContainer{
+    
+    display: flex;
+    flex-direction: column;
+}
+.lastContainer{
+    display: flex;
+    justify-content: center;
+}
+.photoProfil{
+    display: flex;
+    /* justify-content: center; */
+    border-radius: 50%;
+    border: 9px solid gray;
+    width: 7rem;
+    height: 8rem;
+    
+}
+.name{
+   font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+   font-weight: bold;
+   text-align: center; 
+   color: rgba(0, 0, 0, 0.39);
+}
+h1{
+   text-align: center;
+   color: rgba(134, 70, 70, 0.39);    
+}
+.seconContainer p{
+    text-align: center;
+    color: rgba(0, 0, 0, 0.5);
+}
+.lastContainer button{
+    display: flex;
+    align-items: center;
+}
+.button{
+    width: 7rem;
+    height: 2rem;
+    border: transparent;
+    background-color: rgb(0, 0, 0, 0.2);
+    box-shadow: 6px 6px 6px rgb(0, 0, 0, 0.2);
+    border-radius: 20px;
+    padding: 15px;
+}
+.button:hover{
+    color: white;
+    opacity: 0.6;
+    transition: 2s;
+    background-color: rgba(92, 17, 214, 0.623);
+}
+@media  screen and (max-width: 768px) {
+    .containerMain{
+        width: 25rem;
+        height: 23rem;
+    }
+}
+@media screen and (max-width: 425px){
+     .containerMain{
+        width: 16rem;
+        height: 30rem;
+    }
+}
